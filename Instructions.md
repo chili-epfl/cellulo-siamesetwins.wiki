@@ -1,5 +1,6 @@
 # Instructions for players
-
+## Playing field
+`![cellulo numbers map](https://imgur.com/a/gxq9x3x)`
 ## Goal
 The game is designed for 2 players. Each player controls one Cellulo robot, with blue and green LED colors respectively. The goal is to maneuver each robot to the circle whose number corrseponds to the number of LEDs lit on the robot, using the minimum number of moves required to do so. Each time this is accomplished, the teams' score increases by one. Try to achieve the highest score in 6 minutes of play!
 
