@@ -12,7 +12,7 @@ Movve your robot a few centimeters in a vertical or horizontal direction. Both r
 ### Rotation
 Rotate your robot about 40 degrees clockwise or counter-clockwise. The other player's robot will move in the direction of rotation, along the perpendicular to the line joining both robots. If the movement is impossible, the robots' LEDs turn red and it will vibrate.
 
-Please have a look at [this video](https://www.youtube.com/watch?v=zZ8EhDnRQvQ) that demonstrates the movement system. Rotations especially can seem a bit unintuitive at first.
+Please have a look at [this video](https://vimeo.com/268600065) that demonstrates the movement system. Rotations especially can seem a bit unintuitive at first.
 
 ## Strategy
 Since no point is given if you take more than the mimimum required moves to achieve both robots' goal positions, it is important to plan your moves ahead...you should coordinate each of your moves with your partner.
