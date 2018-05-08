@@ -14,4 +14,7 @@ Rotate your robot about 40 degrees clockwise or counter-clockwise. The other pla
 
 Please have a look at [this video](https://vimeo.com/268600065) that demonstrates the movement system. Rotations especially can seem a bit unintuitive at first.
 
+## Strategy
+Since no point is given if you take more than the mimimum required moves to achieve both robots' goal positions, it is important to plan your moves ahead...you should coordinate each of your moves with your partner.
+
 Good luck :)
